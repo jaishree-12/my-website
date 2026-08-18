@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>She Can Foundation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div id="loader">
+
+  <!-- FLOATING PLATFORMS -->
+  <div class="platform" style="width:180px;height:12px;bottom:18%;left:5%;animation-duration:4s;animation-delay:0s;transform:rotateX(60deg);"></div>
+  <div class="platform" style="width:120px;height:10px;bottom:25%;right:8%;animation-duration:5s;animation-delay:1s;transform:rotateX(60deg);"></div>
+  <div class="platform" style="width:90px;height:8px;bottom:35%;left:15%;animation-duration:3.5s;animation-delay:0.5s;transform:rotateX(60deg);"></div>
+  <div class="platform" style="width:60px;height:8px;bottom:40%;right:20%;animation-duration:4.5s;animation-delay:1.5s;transform:rotateX(60deg);"></div>
+  <div class="platform" style="width:200px;height:14px;bottom:12%;right:0%;animation-duration:6s;animation-delay:0.2s;transform:rotateX(60deg);"></div>
+
+  <!-- WARRIOR CHARACTER -->
+ <!-- WARRIOR CHARACTER -->
+  <div class="warrior">
+    <img 
+      src="warrior.png" 
+      alt="Warrior Woman"
+      style="width:220px; animation: warriorIdle 3s infinite ease-in-out; filter: drop-shadow(0 0 25px rgba(100,150,255,0.9));"
+    />
+  </div>
+
+  <!-- GROUND SHADOW -->
+  <div class="warrior-shadow"></div>
+
+  <!-- LOADER UI -->
+  <div class="loader-ui">
+    <div class="loader-title">She Can</div>
+    <div class="loader-subtitle">Foundation</div>
+    <div class="loader-bar-wrap">
+      <div class="loader-bar"></div>
+    </div>
+    <div class="loader-text">Initializing...</div>
+  </div>
+
+</div>
+
+  <nav>
+    <div class="nav-logo">She Can Foundation</div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#volunteer">Volunteer</a></li>
+    </ul>
+  </nav>
+
+  <section id="home">
+    <span class="hero-tag">Empowering Women & Girls</span>
+    <h1 class="hero-title">She Can.<br><span>You Can. We Can.</span></h1>
+    <p class="hero-sub">Building a world where every woman and girl has the tools, support, and confidence to reach her full potential.</p>
+    <a href="#volunteer" class="btn-primary">Join Us Today</a>
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=700&q=80" alt="Group of girls"/>
+    </div>
+  </section>
+
+  <section id="about" class="fade-section">
+    <p class="section-label">Who We Are</p>
+    <h2 class="section-title">About She Can Foundation</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>She Can Foundation is a non-profit organization dedicated to empowering women and girls through education, skill development, and community building.</p>
+        <p>Our programs reach underserved communities, providing mentorship, resources, and a strong network of support to help women rise above barriers.</p>
+      </div>
+      <div class="about-cards">
+        <div class="about-card">
+          <span class="card-icon">📚</span>
+          <div>
+            <div class="card-title">Education Access</div>
+            <div class="card-desc">Scholarships and learning programs for girls in need.</div>
+          </div>
+        </div>
+        <div class="about-card">
+          <span class="card-icon">💼</span>
+          <div>
+            <div class="card-title">Skill Development</div>
+            <div class="card-desc">Vocational training to build economic independence.</div>
+          </div>
+        </div>
+        <div class="about-card">
+          <span class="card-icon">🤝</span>
+          <div>
+            <div class="card-title">Community Support</div>
+            <div class="card-desc">A safe space for women to connect, grow, and thrive.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="volunteer" class="fade-section">
+    <h2>Be Part of the Change</h2>
+    <p>Your time, skills, and passion can transform lives. Join our family of volunteers and help us build a more equal world.</p>
+    <a href="mailto:volunteer@shecantfoundation.org" class="btn-white">🌸 Volunteer / Join Us</a>
+  </section>
+
+  <footer class="fade-section">
+    <div class="footer-logo">She Can Foundation</div>
+    <p>Empowering women and girls, one step at a time.</p>
+    <p style="margin-top:0.5rem;">© 2025 She Can Foundation · <a href="#volunteer">Get Involved</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
